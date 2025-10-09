@@ -20,7 +20,7 @@ void loop() {//检验是否要读取数据
     byte Data = BTSerial.read();
     // 如果是第一个字节，检查是否为包头
     if (i == 0) {
-      if (Data = 0x5A){
+      if (Data == 0x5A){
         datas[i]=Data;
         i++;
       } else{
